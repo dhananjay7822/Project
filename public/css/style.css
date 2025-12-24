@@ -1,0 +1,144 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  font-optical-sizing: auto;
+  font-weight: 400; /* or 500, 600, 700 */
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  background-color: whitesmoke !important;
+}
+
+main {
+  flex: 1;
+}
+
+.container {
+  /* flex: 1; */
+  max-width: 100% !important;
+  padding-left: 8rem !important;
+  padding-right: 8rem !important;
+}
+
+/* NavBar */
+.navbar {
+  height: 5rem;
+  background-color: #1b3c53;
+}
+
+.fa-compass {
+  color: #fe424d;
+  font-size: 2rem;
+}
+
+.nav-link {
+  color: wheat !important;
+}
+
+/* Footer */
+.f-info-links a {
+  text-decoration: none;
+  color: #222222;
+}
+
+.f-info-links a:hover {
+  text-decoration: underline;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.f-info-socials i {
+  font-size: 1.3rem;
+  margin-right: 1rem;
+}
+
+.f-info {
+  text-align: center;
+  height: 8rem;
+  display: flex;
+  background-color: #e3e3e3;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  align-content: space-evenly;
+}
+
+/* Cards */
+.listing-card {
+  background-color: #fff2ef !important;
+  border: none !important;
+  margin-bottom: 2rem;
+  border-radius: 1rem !important;
+  padding-bottom: 1rem;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  overflow: hidden !important; /* Ensure image rounding */
+  transition: transform 0.3s ease !important;
+}
+
+.card-img-top {
+  margin-top: 1rem !important;
+  border-radius: 1rem !important;
+  width: 100% !important; 
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 0.5rem !important;
+}
+
+.card-text p {
+  font-weight: 400;
+}
+
+.listing-link {
+  text-decoration: none;
+}
+
+/* Card Effects */
+.card-img-overlay {
+  opacity: 0;
+}
+
+.card-img-overlay:hover {
+  opacity: 0.2;
+  background-color: white;
+}
+
+/* New page */
+.add-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+/* Edit Page*/
+
+.edit-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+/* Show Page */
+.show-img {
+  height: 30vh;
+}
+
+.btns {
+  display: flex;
+}
+
+.show-card {
+  padding-left: 0;
+  padding-right: 0;
+}
